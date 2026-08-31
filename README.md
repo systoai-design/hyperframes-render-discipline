@@ -49,7 +49,7 @@ blank, including the good one. That mistake looks exactly like a real bug. It co
 round here before the numbers made it obvious.
 
 Both images above were produced by a script driving the demo page from the companion
-`threejs-scroll-sites` repo, whose render governor stops drawing when nothing moves.
+[`threejs-scroll-sites`](https://github.com/systoai-design/threejs-scroll-sites) repo, whose render governor stops drawing when nothing moves.
 That is precisely the condition where a naive screenshot returns nothing.
 
 ---
@@ -91,8 +91,9 @@ two blind fixes, and whenever you screenshot a canvas or WebGL scene.
 
 ## Related Systo skills
 
-- **threejs-scroll-sites** for the render governor that creates the not-drawing condition
-- **manifesto** for frame-accurate video replication, which lives or dies on honest captures
+- [**threejs-scroll-sites**](https://github.com/systoai-design/threejs-scroll-sites) for the render governor that creates the not-drawing condition
+- [**manifesto**](https://github.com/systoai-design/manifesto) for frame-accurate video replication, which lives or dies on honest captures
+- [**motion-graphics-director**](https://github.com/systoai-design/motion-graphics-director) runs the process gates before this skill's technical ones
 
 ## House style
 
